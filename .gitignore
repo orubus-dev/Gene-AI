@@ -1,0 +1,80 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training data
+*.jsonl
+*.jsonl.gz
+*.parquet
+*.arrow
+*.csv
+*.tsv
+data/
+datasets/
+raw/
+processed/
+normalized/
+filtered/
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+
+# Downloaded third-party models
+gene/models/
+
+# Runtime state
+*.db
+*.sqlite
+*.sqlite3
+runtime/
+cache/
+caches/
+artifacts/
+checkpoints/
+runs/
+outputs/
+logs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+*.log

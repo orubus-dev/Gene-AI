@@ -1,0 +1,11 @@
+﻿cff-version: 1.2.0
+title: "Gene AI"
+message: "If you use Gene AI in research or software, please cite the Gene AI project."
+type: software
+authors:
+  - family-names: "Chume"
+    given-names: "Benjamin"
+repository-code: "https://github.com/benjaminchume-droid/Gene-AI"
+license: "LicenseRef-Gene-Proprietary"
+version: "1.0.0"
+year: 2026

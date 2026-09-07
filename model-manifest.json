@@ -1,0 +1,26 @@
+﻿{
+  "name": "Gene AI",
+  "organization": "Velocity Labs",
+  "version": "1.0.0",
+  "status": "architecture-release",
+  "models": {
+    "gene-200m": {
+      "parameters": 195551712,
+      "context_length": 112000,
+      "attention_window": 8192
+    },
+    "gene-500m": {
+      "parameters": 503374848,
+      "context_length": 112000,
+      "attention_window": 8192
+    },
+    "gene-700m": {
+      "parameters": 697368320,
+      "context_length": 112000,
+      "attention_window": 8192
+    }
+  },
+  "weights_in_repository": false,
+  "training_data_in_repository": false,
+  "third_party_model_weights_in_repository": false
+}
